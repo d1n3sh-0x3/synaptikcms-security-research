@@ -53,6 +53,14 @@ The PoC is provided in:
 synaptik_rce.py
 ```
 
+
+https://github.com/user-attachments/assets/0cc7a657-a611-48fc-bd90-c172e9122ab9
+
+
+
+
+
+
 The script creates a PHP payload and uploads it using a non-PHP filename before attempting to rename it to a PHP filename.
 
 ### Usage
