@@ -95,6 +95,9 @@ The issue was subsequently patched by the project maintainers, and the researche
 ## References
 
 * SynaptikCMS: https://github.com/synaptikcms/synaptik-cms
+* MITRE:	https://www.cve.org/CVERecord?id=CVE-2026-92247
+* NVD:	https://nvd.nist.gov/vuln/detail/CVE-2026-92247
+* CVE Details:	https://www.cvedetails.com/cve/CVE-2026-92247/
 * Researcher: https://d1n3sh-0x3.github.io/
 
 ## Disclaimer
